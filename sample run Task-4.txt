@@ -1,0 +1,45 @@
+==================================
+       MESS BILL SPLITTER
+==================================
+Enter number of members: 3
+Enter member 1 name: Shivang
+Enter member 2 name: Rahul
+Enter member 3 name: Aman
+
+========== MAIN MENU ==========
+1. Add Expense
+2. View Expense History
+3. View Member Balances
+4. Settle Up
+5. Exit
+Enter your choice: 1
+Who paid? Shivang
+Enter amount: ₹900
+Enter expense description: Groceries
+Expense added successfully!
+
+========== MAIN MENU ==========
+Enter your choice: 1
+Who paid? Rahul
+Enter amount: ₹300
+Enter expense description: Water cans
+Expense added successfully!
+
+========== MAIN MENU ==========
+Enter your choice: 3
+
+========== MEMBER BALANCES ==========
+Shivang         Gets back: ₹500.00
+Rahul           Owes: ₹100.00
+Aman            Owes: ₹400.00
+
+========== MAIN MENU ==========
+Enter your choice: 4
+
+========== SETTLEMENT SUMMARY ==========
+Rahul pays Shivang: ₹100.00
+Aman pays Shivang: ₹400.00
+
+========== MAIN MENU ==========
+Enter your choice: 5
+Thank you for using Mess Bill Splitter!
